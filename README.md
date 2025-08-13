@@ -3,7 +3,7 @@
 [![Node CI](https://github.com/kalwar/null_or_empty/actions/workflows/whatever.yml/badge.svg)](https://github.com/kalwar/null_or_empty/actions/workflows/whatever.yml)
 # My Badge
 
-![Galaxy Brain Badge](Media/Badges/Galaxy-Brain/PNG/GalaxyBrain_Gold.png)
+[![Galaxy Brain Badge](Media/Badges/Galaxy-Brain/PNG/GalaxyBrain_Gold.png)
 
 A simple Node.js package that checks, if a given string is null or empty.
 
